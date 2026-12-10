@@ -2,13 +2,13 @@ Mustafa Mehmood
 
 Applied Scientist    Agentic System Design, Evaluation & Fine-Tuning
 
-mustafamehmood8998@gmail.com    Open to Relocate    +44 7769 504 569    Website    LinkedIn    GitHub 
+mustafamehmood8998@gmail.com    Netherlands work visa (no sponsorship required)    +44 7769 504 569    Website    LinkedIn    GitHub 
 
 Experience
 
 London, UK
 
-June 2025 – Present
+June 2025 – Dec 2026
 
 Applied Scientist
 
@@ -52,6 +52,12 @@ MSc Artificial Intelligence - Grade: Distinction
 
 BSc Computer Science (Hons)
 
+Publications
+
+Mehmood, M., et al. (2026). As Detailed as the Expert [full title TBC]. Thomson Reuters Labs, in internal review.
+
+Mehmood, M., Amin, H. U. (2024). Pre-diagnosis for Autism Spectrum Disorder Using Eye-Tracking and Machine Learning Techniques. Advances in Brain Inspired Cognitive Systems, Springer Nature Singapore.
+
 Key Projects
 
 Sherlock-AI: Character Emulation with LLMs Website Repo
@@ -62,19 +68,9 @@ Sherlock-AI: Character Emulation with LLMs Website Repo
 
 - Added ReAct-style deductive reasoning, served via OpenRouter API or local GGUF to trade off cost and latency.
 
-- Created an interactive story mode where players shape branching mysteries through choices and free-form actions, with streamed structured output for real-time scene generation and auto-summarized context.
-
-CourseCompanion: RAG-Powered Course Assistant Repo
-
-- Built a platform for professors to spin up AI teaching assistants that answer student queries over knowledge bases auto-generated from course materials, using FAISS-backed RAG with LangChain, Flask and PostgreSQL.
-
 DeepGaze: Autism Diagnosis with ML and Webcam Eye-Tracking Demo Video Repo
 
 - Built a modular Flask web app for webcam-based eye-tracking data collection, visualization, real-time prediction, and model retraining, operationalizing the autism-detection method from my publication.
-
-Publication
-
-Mehmood, M., Amin, H. U. (2024). Pre-diagnosis for Autism Spectrum Disorder Using Eye-Tracking and Machine Learning Techniques. Advances in Brain Inspired Cognitive Systems, Springer Nature Singapore.
 
 Technical Skills
 
